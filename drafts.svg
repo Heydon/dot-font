@@ -24,9 +24,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="0.18524131"
-     inkscape:cx="1579.0214"
-     inkscape:cy="1878.6306"
+     inkscape:zoom="0.19527616"
+     inkscape:cx="1569.5721"
+     inkscape:cy="2493.9041"
      inkscape:window-width="1512"
      inkscape:window-height="949"
      inkscape:window-x="1920"
@@ -2514,16 +2514,16 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse194-0-4"
-       cx="-302.5"
-       cy="517.50018"
+       cx="-312.5"
+       cy="517.5"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse195-0-8"
-       cx="-302.5"
-       cy="527.50012"
+       cx="-312.5"
+       cy="527.49994"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
@@ -2631,16 +2631,16 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse258-2-4"
-       cx="302.5"
-       cy="-547.5"
+       cx="312.5"
+       cy="-547.49982"
        rx="2.5"
        ry="2.4999998"
        transform="scale(1,-1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse259-4-9"
-       cx="302.5"
-       cy="-537.5"
+       cx="312.5"
+       cy="-537.49982"
        rx="2.5"
        ry="2.4999998"
        transform="scale(1,-1)" />
@@ -5616,72 +5616,72 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse584"
-       cx="-302.5"
-       cy="487.5"
+       cx="-312.5"
+       cy="487.49982"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse585"
-       cx="-302.5"
-       cy="497.49994"
+       cx="-312.5"
+       cy="497.49976"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse586"
-       cx="302.5"
-       cy="-507.49982"
+       cx="312.5"
+       cy="-507.49963"
        rx="2.5"
        ry="2.4999998"
        transform="scale(1,-1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse587"
-       cx="-302.5"
-       cy="457.50006"
+       cx="-312.5"
+       cy="457.49988"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse588"
-       cx="-302.5"
-       cy="467.5"
+       cx="-312.5"
+       cy="467.49982"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse589"
-       cx="302.5"
-       cy="-477.49988"
+       cx="312.5"
+       cy="-477.49969"
        rx="2.5"
        ry="2.4999998"
        transform="scale(1,-1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse590"
-       cx="-302.5"
-       cy="427.50018"
+       cx="-312.5"
+       cy="427.5"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse591"
-       cx="-302.5"
-       cy="437.50012"
+       cx="-312.5"
+       cy="437.49994"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse592"
-       cx="302.5"
-       cy="-447.5"
+       cx="312.5"
+       cy="-447.49982"
        rx="2.5"
        ry="2.4999998"
        transform="scale(1,-1)" />
@@ -17419,5 +17419,19 @@
        cy="107.50006"
        rx="2.5"
        ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse1027"
+       cx="952.5"
+       cy="-417.5"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <circle
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="circle1027"
+       cx="477.49997"
+       cy="507.5"
+       r="2.5" />
   </g>
 </svg>
