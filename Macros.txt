@@ -1,0 +1,9 @@
+import random
+random.seed()
+
+characters = Glyphs.font.selectedLayers
+	for character in characters:
+		for component in character.components:
+			if (component.name.startswith('_part.dot')):
+				number = random.randint(1, 5)
+				component.name = f'_part.dot{number}'
