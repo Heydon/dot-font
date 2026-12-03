@@ -24,9 +24,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="true"
-     inkscape:zoom="0.11972426"
-     inkscape:cx="1720.6203"
-     inkscape:cy="1161.0011"
+     inkscape:zoom="0.14791836"
+     inkscape:cx="5861.3414"
+     inkscape:cy="3657.4229"
      inkscape:window-width="1512"
      inkscape:window-height="949"
      inkscape:window-x="1920"
@@ -4438,8 +4438,15 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse398-8"
-       cx="647.5"
-       cy="487.5"
+       cx="647.68298"
+       cy="482.74243"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse398-8-2"
+       cx="647.45276"
+       cy="492.45648"
        rx="2.5"
        ry="2.4999998" />
     <circle
@@ -5797,7 +5804,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse713"
-       cx="760"
+       cx="767.43524"
        cy="-337.5"
        rx="2.5"
        ry="2.4999998"
@@ -5805,7 +5812,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse714"
-       cx="760"
+       cx="767.43524"
        cy="-327.5"
        rx="2.5"
        ry="2.4999998"
@@ -5813,7 +5820,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse715"
-       cx="760"
+       cx="767.43524"
        cy="-317.5"
        rx="2.5"
        ry="2.4999998"
@@ -5821,7 +5828,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse716"
-       cx="760"
+       cx="767.43524"
        cy="-307.5"
        rx="2.5"
        ry="2.4999998"
@@ -5829,7 +5836,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse717"
-       cx="760"
+       cx="767.43524"
        cy="-297.5"
        rx="2.5"
        ry="2.4999998"
@@ -5837,7 +5844,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse718"
-       cx="760"
+       cx="767.43524"
        cy="-287.5"
        rx="2.5"
        ry="2.4999998"
@@ -5845,7 +5852,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse719"
-       cx="760"
+       cx="767.43524"
        cy="-277.5"
        rx="2.5"
        ry="2.4999998"
@@ -5853,7 +5860,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse720"
-       cx="760"
+       cx="767.43524"
        cy="-267.5"
        rx="2.5"
        ry="2.4999998"
@@ -5861,7 +5868,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse721"
-       cx="760"
+       cx="767.43524"
        cy="-257.5"
        rx="2.5"
        ry="2.4999998"
@@ -5869,7 +5876,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse722"
-       cx="760"
+       cx="767.43524"
        cy="-247.5"
        rx="2.5"
        ry="2.4999998"
@@ -5877,7 +5884,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse723"
-       cx="770"
+       cx="777.43524"
        cy="-257.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5885,7 +5892,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse724"
-       cx="775"
+       cx="782.43524"
        cy="-267.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5893,7 +5900,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse725"
-       cx="780"
+       cx="787.43524"
        cy="-277.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5901,7 +5908,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse726"
-       cx="785"
+       cx="792.43524"
        cy="-287.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5909,7 +5916,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse727"
-       cx="790"
+       cx="797.43524"
        cy="-297.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5917,7 +5924,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse728"
-       cx="840"
+       cx="847.43524"
        cy="-267.5"
        rx="2.5"
        ry="2.4999998"
@@ -5925,7 +5932,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse729"
-       cx="760"
+       cx="767.43524"
        cy="-387.5"
        rx="2.5"
        ry="2.4999998"
@@ -5933,7 +5940,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse730"
-       cx="760"
+       cx="767.43524"
        cy="-377.5"
        rx="2.5"
        ry="2.4999998"
@@ -5941,7 +5948,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse731"
-       cx="760"
+       cx="767.43524"
        cy="-367.5"
        rx="2.5"
        ry="2.4999998"
@@ -5949,7 +5956,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse732"
-       cx="760"
+       cx="767.43524"
        cy="-357.5"
        rx="2.5"
        ry="2.4999998"
@@ -5957,7 +5964,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse733"
-       cx="760"
+       cx="767.43524"
        cy="-347.5"
        rx="2.5"
        ry="2.4999998"
@@ -5965,7 +5972,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse734"
-       cx="840"
+       cx="847.43524"
        cy="-337.64581"
        rx="2.5"
        ry="2.4999998"
@@ -5973,7 +5980,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse735"
-       cx="840"
+       cx="847.43524"
        cy="-327.64578"
        rx="2.5"
        ry="2.4999998"
@@ -5981,7 +5988,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse736"
-       cx="840"
+       cx="847.43524"
        cy="-317.64578"
        rx="2.5"
        ry="2.4999998"
@@ -5989,7 +5996,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse737"
-       cx="840"
+       cx="847.43524"
        cy="-307.64578"
        rx="2.5"
        ry="2.4999998"
@@ -5997,7 +6004,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse738"
-       cx="840"
+       cx="847.43524"
        cy="-297.64578"
        rx="2.5"
        ry="2.4999998"
@@ -6005,7 +6012,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse739"
-       cx="840"
+       cx="847.43524"
        cy="-287.64578"
        rx="2.5"
        ry="2.4999998"
@@ -6013,7 +6020,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse740"
-       cx="840"
+       cx="847.43524"
        cy="-277.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6021,7 +6028,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse741"
-       cx="840"
+       cx="847.43524"
        cy="-387.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6029,7 +6036,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse742"
-       cx="840"
+       cx="847.43524"
        cy="-377.64584"
        rx="2.5"
        ry="2.4999998"
@@ -6037,7 +6044,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse743"
-       cx="840"
+       cx="847.43524"
        cy="-367.64584"
        rx="2.5"
        ry="2.4999998"
@@ -6045,7 +6052,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse744"
-       cx="840"
+       cx="847.43524"
        cy="-357.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6053,7 +6060,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse745"
-       cx="840"
+       cx="847.43524"
        cy="-347.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6061,7 +6068,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse748"
-       cx="840"
+       cx="847.43524"
        cy="-257.5"
        rx="2.5"
        ry="2.4999998"
@@ -6069,7 +6076,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse749"
-       cx="840"
+       cx="847.43524"
        cy="-247.5"
        rx="2.5"
        ry="2.4999998"
@@ -6077,7 +6084,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse750"
-       cx="795"
+       cx="802.43524"
        cy="-307.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6085,7 +6092,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse751"
-       cx="800"
+       cx="807.43524"
        cy="-317.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6093,7 +6100,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse752"
-       cx="-830"
+       cx="-837.43524"
        cy="-257.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6101,7 +6108,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse753"
-       cx="-825"
+       cx="-832.43524"
        cy="-267.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6109,7 +6116,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse754"
-       cx="-820"
+       cx="-827.43524"
        cy="-277.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6117,7 +6124,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse755"
-       cx="-815"
+       cx="-822.43524"
        cy="-287.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6125,7 +6132,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse756"
-       cx="-810"
+       cx="-817.43524"
        cy="-297.64581"
        rx="2.5"
        ry="2.4999998"
@@ -6133,7 +6140,7 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse757"
-       cx="-805"
+       cx="-812.43524"
        cy="-307.64581"
        rx="2.5"
        ry="2.4999998"
@@ -7307,6 +7314,265 @@
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse322-3-5"
+       cx="1767.4546"
+       cy="632.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse323-7-6"
+       cx="1762.6958"
+       cy="642.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse324-1-3"
+       cx="1757.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse325-2-63"
+       cx="1752.446"
+       cy="662.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse326-6-0"
+       cx="1747.3212"
+       cy="672.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse327-1-8"
+       cx="1741.8302"
+       cy="681.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse328-7-4"
+       cx="1737.0714"
+       cy="691.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse329-6-0"
+       cx="1731.9465"
+       cy="701.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse330-5-46"
+       cx="1727.1877"
+       cy="711.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse331-0-4"
+       cx="1722.7949"
+       cy="721.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse332-4-6"
+       cx="1792.3469"
+       cy="582.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse333-5-4"
+       cx="1787.222"
+       cy="592.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse334-1-3"
+       cx="1782.4633"
+       cy="602.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse335-2-8"
+       cx="1777.3384"
+       cy="612.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse336-3-4"
+       cx="1771.8474"
+       cy="622.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse337-7-0"
+       cx="1767.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse338-2-0"
+       cx="1777.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse339-4-9"
+       cx="1787.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse340-1-3"
+       cx="1797.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse341-8-7"
+       cx="1807.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse342-2-5"
+       cx="1817.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse342-2-3-7"
+       cx="1827.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse850-2"
+       cx="1847.4546"
+       cy="632.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse851-9"
+       cx="1842.6958"
+       cy="642.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse852-75"
+       cx="1837.5709"
+       cy="652.22015"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse853-65"
+       cx="1832.446"
+       cy="662.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse854-3"
+       cx="1827.3212"
+       cy="672.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse855-0"
+       cx="1821.8302"
+       cy="681.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse856-4"
+       cx="1817.0714"
+       cy="691.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse857-85"
+       cx="1811.9465"
+       cy="701.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse858-5"
+       cx="1807.1877"
+       cy="711.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse859-5"
+       cx="1802.7949"
+       cy="721.85413"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse860-4"
+       cx="1872.3469"
+       cy="582.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse861-2"
+       cx="1867.222"
+       cy="592.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse862-1"
+       cx="1862.4633"
+       cy="602.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse863-9"
+       cx="1857.3384"
+       cy="612.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse864-2"
+       cx="1851.8474"
+       cy="622.58624"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse322-3-9"
        cx="677.5"
        cy="-1222.5"
@@ -8254,133 +8520,133 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse905"
        cx="417.5"
-       cy="586.64185"
+       cy="587.64215"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse906"
        cx="427.5"
-       cy="586.64185"
+       cy="587.64215"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse907"
        cx="437.5"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse908"
        cx="447.5"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse909"
        cx="457.5"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse910"
        cx="467.5"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse911"
        cx="477.5"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse912"
        cx="487.50003"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse913"
        cx="497.50003"
-       cy="586.49597"
+       cy="587.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse914"
        cx="417.5"
-       cy="726.64185"
+       cy="727.64215"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse915"
        cx="427.5"
-       cy="726.64185"
+       cy="727.64215"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse916"
        cx="437.5"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse917"
        cx="447.5"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse918"
        cx="457.5"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse919"
        cx="467.5"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse920"
        cx="477.5"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse921"
        cx="487.50003"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse922"
        cx="497.50003"
-       cy="726.49597"
+       cy="727.49628"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse811-9"
-       cx="-487.5"
-       cy="-596.49597"
+       cx="-487.19284"
+       cy="-597.57727"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8388,7 +8654,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse812-0"
        cx="-482.5"
-       cy="-606.49597"
+       cy="-607.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8396,7 +8662,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse813-7"
        cx="-477.5"
-       cy="-616.49597"
+       cy="-617.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8404,7 +8670,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse814-1"
        cx="-472.5"
-       cy="-626.49597"
+       cy="-627.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8412,7 +8678,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse815-6"
        cx="-467.5"
-       cy="-636.49597"
+       cy="-637.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8420,7 +8686,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse836-0"
        cx="-462.5"
-       cy="-646.49597"
+       cy="-647.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8428,7 +8694,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse935"
        cx="-457.5"
-       cy="-656.49597"
+       cy="-657.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8436,7 +8702,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse936"
        cx="-452.5"
-       cy="-666.49597"
+       cy="-667.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8444,7 +8710,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse937"
        cx="-447.5"
-       cy="-676.49597"
+       cy="-677.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8452,7 +8718,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse938"
        cx="-442.5"
-       cy="-686.49597"
+       cy="-687.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8460,7 +8726,7 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse939"
        cx="-437.5"
-       cy="-696.49597"
+       cy="-697.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -8468,15 +8734,15 @@
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse940"
        cx="-432.5"
-       cy="-706.49597"
+       cy="-707.49628"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse941"
-       cx="-427.5"
-       cy="-716.49597"
+       cx="-426.96689"
+       cy="-717.39435"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -26236,10 +26502,10 @@
        ry="2.4999998"
        transform="scale(-1)" />
     <ellipse
-       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-dasharray:none;stroke-linejoin:round"
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
        id="ellipse1222"
        cx="-267.5"
-       cy="-852.5"
+       cy="-842.54419"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1)" />
@@ -26295,28 +26561,28 @@
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="circle1228"
        cx="-262.5"
-       cy="-842.50006"
+       cy="-832.54425"
        r="2.5"
        transform="scale(-1)" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="circle1229"
        cx="-257.5"
-       cy="-832.5"
+       cy="-822.54419"
        r="2.5"
        transform="scale(-1)" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="circle1230"
        cx="-247.50006"
-       cy="-827.5"
+       cy="-817.54419"
        r="2.5"
        transform="scale(-1)" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="circle1231"
        cx="-237.5"
-       cy="822.50006"
+       cy="812.54425"
        r="2.5"
        transform="scale(-1,1)" />
     <ellipse
@@ -26337,20 +26603,20 @@
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="circle1232"
-       cx="227.5"
-       cy="822.5"
+       cx="227.35341"
+       cy="812.38477"
        r="2.5" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="path1233"
-       cx="207.5"
-       cy="822.5"
+       cx="207.06021"
+       cy="817.66229"
        r="2.5" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
        id="path1234"
-       cx="217.5"
-       cy="822.5"
+       cx="217.35341"
+       cy="812.53137"
        r="2.5" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;paint-order:normal"
@@ -26409,42 +26675,42 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1243"
-       cx="317.5"
-       cy="822.5"
+       cx="322.41766"
+       cy="817.58234"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1245"
-       cx="327.5"
-       cy="817.5"
+       cx="332.69086"
+       cy="812.30914"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1246"
-       cx="337.5"
-       cy="812.5"
+       cx="342.53598"
+       cy="812.4613"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1247"
-       cx="347.5"
+       cx="352.45749"
        cy="812.5"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1248"
-       cx="357.5"
-       cy="812.5"
+       cx="362.69196"
+       cy="817.45636"
        rx="2.5"
        ry="2.4999998" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1249"
-       cx="-377.5"
+       cx="-372.30911"
        cy="822.5"
        rx="2.5"
        ry="2.4999998"
@@ -26452,16 +26718,8 @@
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1250"
-       cx="-382.5"
+       cx="-377.30911"
        cy="832.5"
-       rx="2.5"
-       ry="2.4999998"
-       transform="scale(-1,1)" />
-    <ellipse
-       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
-       id="ellipse1251"
-       cx="-367.5"
-       cy="817.5"
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
@@ -27186,6 +27444,14 @@
        transform="scale(-1)" />
     <ellipse
        style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse1351-8"
+       cx="-707.48608"
+       cy="-817.36987"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
        id="ellipse1353"
        cx="-692.5"
        cy="-832.50006"
@@ -27256,5 +27522,544 @@
        rx="2.5"
        ry="2.4999998"
        transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse1"
+       cx="317.43323"
+       cy="827.38617"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse2"
+       cx="162.28009"
+       cy="1082.4786"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse3"
+       cx="157.57915"
+       cy="1092.4788"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse4"
+       cx="152.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse6"
+       cx="182.21208"
+       cy="1042.4788"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse7"
+       cx="177.69919"
+       cy="1052.4788"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse8"
+       cx="172.24609"
+       cy="1062.4788"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse9"
+       cx="167.54515"
+       cy="1072.8547"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse10"
+       cx="162.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse11"
+       cx="172.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse12"
+       cx="182.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse13"
+       cx="192.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse14"
+       cx="202.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse15"
+       cx="212.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse16"
+       cx="222.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse17"
+       cx="232.31409"
+       cy="1102.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse18"
+       cx="192.31409"
+       cy="1112.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse19"
+       cx="192.31409"
+       cy="1122.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse20"
+       cx="192.31409"
+       cy="1132.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse28"
+       cx="192.31409"
+       cy="1142.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse53"
+       cx="192.31409"
+       cy="1152.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse75"
+       cx="192.31409"
+       cy="1162.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse97"
+       cx="192.31409"
+       cy="1172.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse97-1"
+       cx="202.6042"
+       cy="1172.7242"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse97-1-0"
+       cx="181.98441"
+       cy="1172.4783"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse111"
+       cx="192.31409"
+       cy="1062.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse119"
+       cx="192.31409"
+       cy="1072.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse120"
+       cx="192.31409"
+       cy="1082.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse121"
+       cx="192.31409"
+       cy="1092.6667"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse122"
+       cx="192.31409"
+       cy="1032.5967"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse123"
+       cx="192.31409"
+       cy="1042.5967"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse124"
+       cx="192.31409"
+       cy="1052.5967"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse125"
+       cx="-267.5"
+       cy="-852.5"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse126"
+       cx="312.54251"
+       cy="837.49469"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse127"
+       cx="767.73828"
+       cy="762.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse128"
+       cx="762.73828"
+       cy="772.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse129"
+       cx="757.73828"
+       cy="782.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse130"
+       cx="757.73828"
+       cy="792.61334"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse131"
+       cx="837.73828"
+       cy="782.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse132"
+       cx="777.73828"
+       cy="757.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse149"
+       cx="787.73828"
+       cy="752.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse150"
+       cx="797.73828"
+       cy="752.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse151"
+       cx="807.73828"
+       cy="752.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse152"
+       cx="-827.73828"
+       cy="762.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse157"
+       cx="-832.73828"
+       cy="772.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse158"
+       cx="-817.73828"
+       cy="757.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse159"
+       cx="767.73828"
+       cy="-882.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse160"
+       cx="762.73828"
+       cy="-872.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse161"
+       cx="757.73828"
+       cy="-862.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse162"
+       cx="757.73828"
+       cy="-852.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse163"
+       cx="837.73828"
+       cy="-862.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse175"
+       cx="777.73828"
+       cy="-887.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse176"
+       cx="787.73828"
+       cy="-892.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse177"
+       cx="797.73828"
+       cy="-892.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse178"
+       cx="807.73828"
+       cy="-892.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse179"
+       cx="-827.73828"
+       cy="-882.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse180"
+       cx="-832.73828"
+       cy="-872.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse181"
+       cx="-817.73828"
+       cy="-887.61334"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1)" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse182"
+       cx="757.73828"
+       cy="822.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse183"
+       cx="757.73828"
+       cy="832.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse184"
+       cx="757.73828"
+       cy="842.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse185"
+       cx="757.73828"
+       cy="802.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       id="ellipse186"
+       cx="757.73828"
+       cy="812.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse196"
+       cx="772.73828"
+       cy="822.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse197"
+       cx="767.7522"
+       cy="832.74347"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse198"
+       cx="782.73828"
+       cy="817.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse199"
+       cx="792.73828"
+       cy="812.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse204"
+       cx="802.73828"
+       cy="812.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse205"
+       cx="812.73828"
+       cy="812.61328"
+       rx="2.5"
+       ry="2.4999998" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse217"
+       cx="-832.73828"
+       cy="822.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse229"
+       cx="-837.73828"
+       cy="832.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse230"
+       cx="-822.73828"
+       cy="817.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(-1,1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse231"
+       cx="837.73828"
+       cy="-842.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
+    <ellipse
+       style="fill:#000000;stroke:none;stroke-width:10;stroke-linecap:square;stroke-dasharray:none"
+       id="ellipse232"
+       cx="837.73828"
+       cy="-852.61328"
+       rx="2.5"
+       ry="2.4999998"
+       transform="scale(1,-1)" />
   </g>
 </svg>
