@@ -5,13 +5,25 @@ DisplayStrings = (
 "↑↗→↘↓↙←↖↔↕",
 "@HEYDON",
 "27°C",
-"M&S",
+"Don’t use split, since it’s processing all the and 
+creates a full array, not 
+good for longer strings. See @Hackaholic’s approach to use 
+an index. Just that one is 
+also recommending a regex 
+which is clearly not as 
+effective.",
 "ROCK & ROLL",
 "|†‡",
 "@&¶©®™°|¦†‡",
 "↔T↕P",
 "BREAD & ROLL",
-"™",
+"SEND 
+HELP",
+EXTEME,
+"@HEYDON",
+"•ONE
+•TWO
+•THREE",
 );
 axes = (
 {
@@ -5713,7 +5725,7 @@ unicode = (71,103);
 },
 {
 glyphname = H;
-lastChange = "2026-12-01 15:39:02 +0000";
+lastChange = "2026-12-05 13:12:44 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -5765,7 +5777,7 @@ ref = _part.dot3;
 {
 alignment = -1;
 pos = (0,288);
-ref = _part.dot3;
+ref = _part.dot1;
 },
 {
 alignment = -1;
@@ -5955,7 +5967,7 @@ ref = _part.dot3;
 {
 alignment = -1;
 pos = (0,288);
-ref = _part.dot3;
+ref = _part.dot1;
 },
 {
 alignment = -1;
@@ -6145,7 +6157,7 @@ ref = _part.dot3;
 {
 alignment = -1;
 pos = (0,288);
-ref = _part.dot3;
+ref = _part.dot1;
 },
 {
 alignment = -1;
@@ -6335,7 +6347,7 @@ ref = _part.dot3;
 {
 alignment = -1;
 pos = (0,288);
-ref = _part.dot3;
+ref = _part.dot1;
 },
 {
 alignment = -1;
@@ -17537,7 +17549,7 @@ unicode = (87,119);
 },
 {
 glyphname = X;
-lastChange = "2026-12-01 22:00:29 +0000";
+lastChange = "2026-12-05 12:28:35 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -38144,7 +38156,7 @@ unicode = 39;
 },
 {
 glyphname = at;
-lastChange = "2026-12-03 18:09:01 +0000";
+lastChange = "2026-12-05 13:13:37 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -38384,7 +38396,7 @@ ref = _part.dot2;
 {
 alignment = -1;
 pos = (256,288);
-ref = _part.dot2;
+ref = _part.dot5;
 },
 {
 alignment = -1;
@@ -38642,7 +38654,7 @@ ref = _part.dot2;
 {
 alignment = -1;
 pos = (256,288);
-ref = _part.dot2;
+ref = _part.dot5;
 },
 {
 alignment = -1;
@@ -38900,7 +38912,7 @@ ref = _part.dot2;
 {
 alignment = -1;
 pos = (256,288);
-ref = _part.dot2;
+ref = _part.dot5;
 },
 {
 alignment = -1;
@@ -39158,7 +39170,7 @@ ref = _part.dot2;
 {
 alignment = -1;
 pos = (256,288);
-ref = _part.dot2;
+ref = _part.dot5;
 },
 {
 alignment = -1;
