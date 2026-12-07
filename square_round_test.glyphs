@@ -1,0 +1,1516 @@
+{
+.appVersion = "4108";
+.formatVersion = 4;
+DisplayStrings = (
+".",
+);
+axes = (
+{
+name = Round;
+tag = ROND;
+},
+{
+name = Weight;
+tag = wght;
+},
+);
+date = "2026-12-07 13:34:18 +0000";
+fontMaster = (
+{
+axesValues = (
+0,
+0,
+);
+id = "43536587-49A7-4744-805B-D50C9350986E";
+metricValues = (
+{
+over = 16;
+pos = 800;
+},
+{
+over = 16;
+pos = 700;
+},
+{
+over = 16;
+pos = 500;
+},
+{
+over = -16;
+},
+{
+over = -16;
+pos = -200;
+},
+{
+},
+);
+name = Regular;
+userData = {
+GSCornerCompatibility = :true;
+GSCornerRadius = 1;
+};
+},
+{
+axesValues = (
+100,
+0,
+);
+customParameters = (
+{
+name = "Axis Location";
+value = (
+{
+Axis = Round;
+Location = 100;
+},
+);
+},
+);
+iconName = Bold_Condensed;
+id = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+metricValues = (
+{
+over = 16;
+pos = 800;
+},
+{
+over = 16;
+pos = 700;
+},
+{
+over = 16;
+pos = 500;
+},
+{
+over = -16;
+},
+{
+over = -16;
+pos = -200;
+},
+{
+},
+);
+name = Round;
+userData = {
+GSCornerCompatibility = :true;
+GSCornerRadius = 120;
+};
+},
+{
+axesValues = (
+100,
+100,
+);
+customParameters = (
+{
+name = "Axis Location";
+value = (
+{
+Axis = Round;
+Location = 100;
+},
+{
+Axis = Weight;
+Location = 100;
+},
+);
+},
+);
+iconName = Bold_Extended;
+id = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+metricValues = (
+{
+over = 16;
+pos = 800;
+},
+{
+over = 16;
+pos = 700;
+},
+{
+over = 16;
+pos = 500;
+},
+{
+over = -16;
+},
+{
+over = -16;
+pos = -200;
+},
+{
+},
+);
+name = Bold;
+userData = {
+GSCornerCompatibility = :true;
+GSCornerRadius = 120;
+};
+},
+);
+glyphs = (
+{
+glyphname = A;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 65;
+},
+{
+glyphname = B;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 66;
+},
+{
+glyphname = C;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 67;
+},
+{
+glyphname = D;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 68;
+},
+{
+glyphname = E;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 69;
+},
+{
+glyphname = F;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 70;
+},
+{
+glyphname = G;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 71;
+},
+{
+glyphname = H;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 72;
+},
+{
+glyphname = I;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 73;
+},
+{
+glyphname = J;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 74;
+},
+{
+glyphname = K;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 75;
+},
+{
+glyphname = L;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 76;
+},
+{
+glyphname = M;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 77;
+},
+{
+glyphname = N;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 78;
+},
+{
+glyphname = O;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 79;
+},
+{
+glyphname = P;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 80;
+},
+{
+glyphname = Q;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 81;
+},
+{
+glyphname = R;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 82;
+},
+{
+glyphname = S;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 83;
+},
+{
+glyphname = T;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 84;
+},
+{
+glyphname = U;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 85;
+},
+{
+glyphname = V;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 86;
+},
+{
+glyphname = W;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 87;
+},
+{
+glyphname = X;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 88;
+},
+{
+glyphname = Y;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 89;
+},
+{
+glyphname = Z;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 90;
+},
+{
+glyphname = a;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 97;
+},
+{
+glyphname = b;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 98;
+},
+{
+glyphname = c;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 99;
+},
+{
+glyphname = d;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 100;
+},
+{
+glyphname = e;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 101;
+},
+{
+glyphname = f;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 102;
+},
+{
+glyphname = g;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 103;
+},
+{
+glyphname = h;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 104;
+},
+{
+glyphname = i;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 105;
+},
+{
+glyphname = j;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 106;
+},
+{
+glyphname = k;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 107;
+},
+{
+glyphname = l;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 108;
+},
+{
+glyphname = m;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 109;
+},
+{
+glyphname = n;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 110;
+},
+{
+glyphname = o;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 111;
+},
+{
+glyphname = p;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 112;
+},
+{
+glyphname = q;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 113;
+},
+{
+glyphname = r;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 114;
+},
+{
+glyphname = s;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 115;
+},
+{
+glyphname = t;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 116;
+},
+{
+glyphname = u;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 117;
+},
+{
+glyphname = v;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 118;
+},
+{
+glyphname = w;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 119;
+},
+{
+glyphname = x;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 120;
+},
+{
+glyphname = y;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 121;
+},
+{
+glyphname = z;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 122;
+},
+{
+glyphname = one;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 49;
+},
+{
+glyphname = two;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 50;
+},
+{
+glyphname = three;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 51;
+},
+{
+glyphname = four;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 52;
+},
+{
+glyphname = five;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 53;
+},
+{
+glyphname = six;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 54;
+},
+{
+glyphname = seven;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 55;
+},
+{
+glyphname = eight;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 56;
+},
+{
+glyphname = nine;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 57;
+},
+{
+glyphname = zero;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 48;
+},
+{
+glyphname = period;
+lastChange = "2026-12-07 15:35:00 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+shapes = (
+{
+closed = 1;
+nodes = (
+(128,0,ls),
+(128,0,o),
+(128,0,o),
+(128,0,cs),
+(128,128,ls),
+(128,128,o),
+(128,128,o),
+(128,128,cs),
+(0,128,ls),
+(0,128,o),
+(0,128,o),
+(0,128,cs),
+(0,0,ls),
+(0,0,o),
+(0,0,o),
+(0,0,cs),
+);
+},
+);
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+shapes = (
+{
+closed = 1;
+nodes = (
+(64,0,ls),
+(96,0,o),
+(128,32,o),
+(128,64,cs),
+(128,64,ls),
+(128,96,o),
+(96,128,o),
+(64,128,cs),
+(64,128,ls),
+(32,128,o),
+(0,96,o),
+(0,64,cs),
+(0,64,ls),
+(0,32,o),
+(32,0,o),
+(64,0,cs),
+);
+},
+);
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+shapes = (
+{
+closed = 1;
+nodes = (
+(64,-192,ls),
+(192,-192,o),
+(320,-64,o),
+(320,64,cs),
+(320,64,ls),
+(320,192,o),
+(192.25,320,o),
+(64,320,cs),
+(64,320,ls),
+(-64,320,o),
+(-192,192,o),
+(-192,64,cs),
+(-192,64,ls),
+(-192,-64,o),
+(-64,-192,o),
+(64,-192,cs),
+);
+},
+);
+width = 600;
+},
+);
+unicode = 46;
+},
+{
+glyphname = comma;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 44;
+},
+{
+glyphname = hyphen;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 600;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 600;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 600;
+},
+);
+unicode = 45;
+},
+{
+glyphname = space;
+lastChange = "2026-12-07 15:31:31 +0000";
+layers = (
+{
+layerId = "43536587-49A7-4744-805B-D50C9350986E";
+width = 200;
+},
+{
+layerId = "74E4E7D2-67DD-4023-BDA0-F8526794B2CF";
+width = 200;
+},
+{
+layerId = "53F90EB7-ABBC-4FB7-8C0A-8642812D41AF";
+width = 200;
+},
+);
+unicode = 32;
+},
+);
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "italic angle";
+},
+);
+properties = (
+{
+key = familyNames;
+values = (
+{
+language = dflt;
+value = "New Font";
+},
+);
+},
+);
+settings = {
+gridLength = 16;
+gridSubDivision = 64;
+};
+unitsPerEm = 1000;
+versionMajor = 1;
+versionMinor = 0;
+}
