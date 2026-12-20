@@ -1,19 +1,6 @@
 {
 .appVersion = "4208";
 .formatVersion = 4;
-DisplayStrings = (
-"/X.ss02 YLO",
-BALL,
-"EVERYYY
-DAMN TIME",
-"/asterisk.ss01/daggerdbl.ss02/G.ss02 A/numbersign.ss01 $/H.ss02/slash.ss01 Æ/asterisk.ss02/I.ss02 B€/numbersign.ss02 C/J.ss02 £/slash.ss02 -/K.ss02 D/hyphen.ss01/dollar.ss01/hyphen.ss02/L.ss02 –Ð/endash.ss01/euro.ss01/endash.ss02/M.ss02 —/emdash.ss01 E/sterling.ss01/emdash.ss02 _/N.ss02/underscore.ss01 F/underscore.ss02/dollar.ss02 (/O.ss02 G/parenleft.ss01/euro.ss02/parenleft.ss02/P.ss02 H/sterling.ss02 )+/Q.ss02 I/parenright.ss01/plus.ss01/parenright.ss02/plus.ss02 −/R.ss02 {/minus.ss01/minus.ss02 Ĳ/braceleft.ss01 ×/S.ss02/braceleft.ss02/multiply.ss01 J/multiply.ss02 }/T.ss02 ÷/divide.ss01/braceright.ss01 K/divide.ss02/U.ss02 =/braceright.ss02 L/equal.ss01 [/V.ss02/equal.ss02/bracketleft.ss01/greater.ss01 M/W.ss02/greater.ss02/bracketleft.ss02 <N]/X.ss02 >/less.ss01/bracketright.ss01/less.ss02/Y.ss02 ~O/bracketright.ss02 “/asciitilde.ss01/quotedblleft.ss01/Z.ss02/asciitilde.ss02/quotedblleft.ss02 ”ȷŒ/quotedblright.ss01 %/quotedblright.ss02 ‘/quoteleft.ss01/quoteleft.ss02 P/percent.ss01 ’0/quoteright.ss01/quoteright.ss02 «/percent.ss02 Þ»/zero.ss01 ‹↑›/upArrow.ss01 \"Q/quotedbl.ss01/zero.ss02/upArrow.ss02/quotedbl.ss02 '↗/quotesingle.ss01/quotesingle.ss02 1/northEastArrow.ss01 R/guillemetleft.ss01/northEastArrow.ss02/guillemetright.ss01/one.ss01/guilsinglleft.ss01 →S/guilsinglright.ss01/rightArrow.ss01/one.ss02/guillemetleft.ss02/rightArrow.ss02/guillemetright.ss02/guilsinglleft.ss02 ↘ẞ2/guilsinglright.ss02/southEastArrow.ss01 T/southEastArrow.ss02/two.ss01 @↓/downArrow.ss01 U/two.ss02/downArrow.ss02/at.ss01 ↙V3/southWestArrow.ss01/southWestArrow.ss02/three.ss01/at.ss02 ←W/leftArrow.ss01/three.ss02 &/leftArrow.ss02 X↖4/northWestArrow.ss01/ampersand.ss01/northWestArrow.ss02/four.ss01 Y↔/ampersand.ss02/four.ss02/leftRightArrow.ss01 Z/leftRightArrow.ss02 5¶↕/A.ss01/upDownArrow.ss01/five.ss01/upDownArrow.ss02/paragraph.ss01 ̈̇̀́/B.ss01 ̂/five.ss02 ̊̃/paragraph.ss02 ̧/C.ss01 ̸/_part.dot6 6/_part.dot7/_part.dot8 ©/_part.dot9/_part.horiz/_part.outer/_part.dot2/D.ss01/_part.dot3/_part.dot5/_part.dot4/_part.dot1/six.ss01/copyright.ss01/E.ss01/copyright.ss02/six.ss02/F.ss01 7®/seven.ss01/G.ss01/registered.ss01/seven.ss02/H.ss01/registered.ss02 8™/I.ss01/trademark.ss01/eight.ss01/J.ss01/trademark.ss02 °/K.ss01/eight.ss02/degree.ss01/degree.ss02/L.ss01 |9/bar.ss01/bar.ss02/M.ss01 ¦/nine.ss01/brokenbar.ss01/brokenbar.ss02/N.ss01/nine.ss02 †./O.ss01/period.ss01/dagger.ss01/period.ss02 ,/comma.ss01/comma.ss02/dagger.ss02 :/colon.ss01/P.ss01/colon.ss02 ;/semicolon.ss01 ‡/semicolon.ss02 …/ellipsis.ss01/ellipsis.ss02/Q.ss01/daggerdbl.ss01 !/exclam.ss01/R.ss01/exclam.ss02 ¡/exclamdown.ss01/S.ss01/exclamdown.ss02/T.ss01 ?/question.ss01/U.ss01/question.ss02/V.ss01 ¿/questiondown.ss01/W.ss01/questiondown.ss02 ·/periodcentered.ss01/periodcentered.ss02/X.ss01 •/bullet.ss01/Y.ss01/bullet.ss02/Z.ss01 */A.ss02 #///backslash/B.ss02/backslash.ss01/C.ss02/backslash.ss02/D.ss02/E.ss02/F.ss02",
-"/S.ss02",
-XYLOPHONE,
-XYLOPHONES,
-A,
-"/_part.dot1",
-"/_part.atom",
-);
 axes = (
 {
 name = Weight;
@@ -37538,7 +37525,7 @@ unicode = (7808,7809);
 },
 {
 glyphname = X;
-lastChange = "2026-12-11 14:31:35 +0000";
+lastChange = "2026-12-12 15:57:40 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -67172,7 +67159,7 @@ script = latin;
 {
 category = Letter;
 glyphname = X.ss01;
-lastChange = "2026-12-11 14:33:48 +0000";
+lastChange = "2026-12-12 15:57:40 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -96492,7 +96479,7 @@ script = latin;
 {
 category = Letter;
 glyphname = X.ss02;
-lastChange = "2026-12-11 14:28:04 +0000";
+lastChange = "2026-12-12 15:57:40 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -259292,13 +259279,13 @@ width = 344;
 category = "Smart Glyph";
 export = 0;
 glyphname = _part.atom;
-lastChange = "2026-12-10 14:00:18 +0000";
+lastChange = "2026-12-13 10:06:32 +0000";
 layers = (
 {
 hints = (
 {
 name = _corner.curve;
-origin = (0,0);
+origin = (0,2);
 type = Corner;
 },
 {
@@ -259308,7 +259295,7 @@ type = Corner;
 },
 {
 name = _corner.curve;
-origin = (0,2);
+origin = (0,0);
 type = Corner;
 },
 {
@@ -259335,7 +259322,7 @@ width = 688;
 hints = (
 {
 name = _corner.curve;
-origin = (0,0);
+origin = (0,2);
 type = Corner;
 },
 {
@@ -259345,7 +259332,7 @@ type = Corner;
 },
 {
 name = _corner.curve;
-origin = (0,2);
+origin = (0,0);
 type = Corner;
 },
 {
@@ -259372,7 +259359,7 @@ width = 688;
 hints = (
 {
 name = _corner.curve;
-origin = (0,0);
+origin = (0,2);
 type = Corner;
 },
 {
@@ -259382,7 +259369,7 @@ type = Corner;
 },
 {
 name = _corner.curve;
-origin = (0,2);
+origin = (0,0);
 type = Corner;
 },
 {
@@ -259446,22 +259433,26 @@ width = 688;
 hints = (
 {
 name = _corner.curve;
-origin = (0,0);
+origin = (0,2);
+scale = (0.02,0.02);
 type = Corner;
 },
 {
 name = _corner.curve;
 origin = (0,1);
+scale = (0.02,0.02);
 type = Corner;
 },
 {
 name = _corner.curve;
-origin = (0,2);
+origin = (0,0);
+scale = (0.02,0.02);
 type = Corner;
 },
 {
 name = _corner.curve;
 origin = (0,3);
+scale = (0.02,0.02);
 type = Corner;
 },
 );
@@ -259483,7 +259474,7 @@ width = 688;
 hints = (
 {
 name = _corner.curve;
-origin = (0,0);
+origin = (0,2);
 type = Corner;
 },
 {
@@ -259493,7 +259484,7 @@ type = Corner;
 },
 {
 name = _corner.curve;
-origin = (0,2);
+origin = (0,0);
 type = Corner;
 },
 {
@@ -263058,7 +263049,7 @@ subCategory = Smart;
 {
 export = 0;
 glyphname = _corner.curve;
-lastChange = "2026-12-10 13:55:17 +0000";
+lastChange = "2026-12-12 16:02:29 +0000";
 layers = (
 {
 anchors = (
@@ -263196,10 +263187,10 @@ shapes = (
 closed = 0;
 nodes = (
 (0,0,l),
-(-0.063,0,l),
-(0,0,o),
-(0,0,o),
-(0,0.063,c),
+(-4,0,l),
+(-2,0,o),
+(0,2,o),
+(0,4,c),
 );
 },
 );
