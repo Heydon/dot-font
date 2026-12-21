@@ -4,7 +4,7 @@
 DisplayStrings = (
 "/_part.dot1/_part.dot2/_part.dot3/_part.dot4/_part.dot5/_part.dot6/_part.dot7/_part.dot8/_part.dot9",
 "/_part.dot1",
-HEYDON,
+"Winston H. Bostick (March 5, 1916 – January 19, 1991) was an American physicist who discovered plasmoids, plasma focus, and plasma vortex phenomena. He simulated cosmical astrophysics with laboratory plasma experiments, and showed that Hubble expansion can be produced with repulsive mutual induction between neighboring galaxies acting as homopolar generators. His work on plasmas was claimed to be evidence for finite-sized elementary particles and the composition of strings, but this is not accepted by mainstream science. Winston H. Bostick, born in Freeport, Illinois, received both his B.S. and Ph.D. degrees from the University of Chicago. His Ph.D. thesis on cosmic rays was completed under the direction of Nobel laureate Arthur Compton. While working at the MIT Radiation Laboratory from 1941 to 1948, he helped build a microwave linear electron accelerator. As an associate professor of Tufts University from 1948 to 1954, he researched magnetic pinch effects, which led to his later work on plasma pinch effects. His discoveries of plasmoids and other plasma-related effects began between 1954 and 1956 at the Lawrence Livermore Laboratory, where he continued to act as consultant. A 1956 New York Times front-page story featured Bostick's \"plasma gun\". He served as professor of physics at the Stevens Institute of Technology from 1956 until receiving professor emeritus status at his retirement in 1981, and as head of the physics department from 1968. While visiting Tijuana, Mexico, in 1991, he died of lung cancer at age 74. In 1956 Bostick demonstrated the existence of \"plasmoids\", force-free, charge-carrying \"strings\". Ten years later he postulated an electron composed of helical plasmoids forming vortex \"loops\" around a \"ring\", similar to the Parson Magneton. Bostick maintained that this model could account for atomic structure, strong and weak forces within the nucleus, and that it was a physical basis for string theory, but this view received no support from the mainstream scientific community and is considered fringe science. 99",
 "/_part.dot2",
 "/_part.dot3/_part.dot4/_part.dot5/_part.dot6/_part.dot7/_part.dot8/_part.dot9",
 "/_part.dot2/_part.dot3/_part.dot4/_part.dot5/_part.dot6/_part.dot7/_part.dot8/_part.dot9",
@@ -91084,6 +91084,1173 @@ width = 344;
 unicode = 8203;
 },
 {
+category = Separator;
+glyphname = .notdef;
+layers = (
+{
+layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
+shapes = (
+{
+alignment = -1;
+pos = (224,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (32,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (64,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (96,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (128,0);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,0);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (224,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (256,448);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (32,448);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (64,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,448);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (176,128);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (160,448);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,448);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,64);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,96);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,128);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,160);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,256);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (0,288);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,320);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,352);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,384);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,416);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (0,32);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (0,224);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,64);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,96);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,128);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,160);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (256,256);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,288);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,320);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,352);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,384);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,416);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,32);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,224);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (128,448);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (80,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (144,192);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (80,128);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (176,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,256);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (144,256);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (128,224);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,192);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,160);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (160,160);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,288);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (96,288);
+ref = _part.dot3;
+},
+);
+width = 344;
+},
+{
+layerId = "A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D";
+shapes = (
+{
+alignment = -1;
+pos = (224,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (32,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (64,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (96,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (128,0);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,0);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (224,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (256,448);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (32,448);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (64,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,448);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (176,128);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (160,448);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,448);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,64);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,96);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,128);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,160);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,256);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (0,288);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,320);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,352);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,384);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,416);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (0,32);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (0,224);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,64);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,96);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,128);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,160);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (256,256);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,288);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,320);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,352);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,384);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,416);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,32);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,224);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (128,448);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (80,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (144,192);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (80,128);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (176,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,256);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (144,256);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (128,224);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,192);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,160);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (160,160);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,288);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (96,288);
+ref = _part.dot3;
+},
+);
+width = 344;
+},
+{
+layerId = "E6B0CB5D-8995-4044-8550-D5C767CFF4CB";
+shapes = (
+{
+alignment = -1;
+pos = (224,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (32,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (64,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (96,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (128,0);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,0);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (224,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (256,448);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (32,448);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (64,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,448);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (176,128);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (160,448);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,448);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,64);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,96);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,128);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,160);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,256);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (0,288);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,320);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,352);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,384);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,416);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (0,32);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (0,224);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,64);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,96);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,128);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,160);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (256,256);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,288);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,320);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,352);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,384);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,416);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,32);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,224);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (128,448);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (80,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (144,192);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (80,128);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (176,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,256);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (144,256);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (128,224);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,192);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,160);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (160,160);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,288);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (96,288);
+ref = _part.dot3;
+},
+);
+width = 344;
+},
+{
+layerId = "C739BCE2-A040-420C-9960-7F9501FAB0A4";
+shapes = (
+{
+alignment = -1;
+pos = (224,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (32,0);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (64,0);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (96,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (128,0);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,0);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,0);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (224,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (256,448);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (32,448);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (64,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,448);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (176,128);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (160,448);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (192,448);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,448);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,64);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,96);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,128);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (0,160);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (0,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,256);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (0,288);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,320);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (0,352);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (0,384);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (0,416);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (0,32);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (0,224);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,64);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,96);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,128);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (256,160);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,192);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (256,256);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,288);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (256,320);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (256,352);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,384);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (256,416);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (256,32);
+ref = _part.dot7;
+},
+{
+alignment = -1;
+pos = (256,224);
+ref = _part.dot9;
+},
+{
+alignment = -1;
+pos = (128,448);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (80,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (144,192);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (80,128);
+ref = _part.dot5;
+},
+{
+alignment = -1;
+pos = (176,320);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,256);
+ref = _part.dot3;
+},
+{
+alignment = -1;
+pos = (144,256);
+ref = _part.dot2;
+},
+{
+alignment = -1;
+pos = (128,224);
+ref = _part.dot8;
+},
+{
+alignment = -1;
+pos = (112,192);
+ref = _part.dot1;
+},
+{
+alignment = -1;
+pos = (96,160);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (160,160);
+ref = _part.dot4;
+},
+{
+alignment = -1;
+pos = (160,288);
+ref = _part.dot6;
+},
+{
+alignment = -1;
+pos = (96,288);
+ref = _part.dot3;
+},
+);
+width = 344;
+},
+);
+production = .notdef;
+},
+{
 glyphname = period;
 lastChange = "2026-12-20 14:22:53 +0000";
 layers = (
@@ -173238,7 +174405,7 @@ unicode = 824;
 category = "Smart Glyph";
 export = 0;
 glyphname = _part.dot1;
-lastChange = "2026-12-20 15:49:47 +0000";
+lastChange = "2026-12-20 16:42:22 +0000";
 layers = (
 {
 layerId = "A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0";
@@ -174135,6 +175302,230 @@ width = 200;
 );
 },
 );
+instances = (
+{
+axesValues = (
+67,
+39,
+21,
+);
+id = "2BA258FD-4B5B-4947-B8AB-14238C2CE851";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.39;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = -0.27;
+"C739BCE2-A040-420C-9960-7F9501FAB0A4" = 0.21;
+"E6B0CB5D-8995-4044-8550-D5C767CFF4CB" = 0.67;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Glitched;
+},
+);
+},
+);
+weightClass = 500;
+},
+{
+axesValues = (
+71,
+45,
+0,
+);
+id = "EC8B9273-937D-4206-AE59-C2BB7DEB65EE";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.45;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = -0.16;
+"E6B0CB5D-8995-4044-8550-D5C767CFF4CB" = 0.71;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Stacked;
+},
+);
+},
+);
+weightClass = 500;
+},
+{
+axesValues = (
+58,
+22,
+19,
+);
+id = "818C1958-5300-4C6D-997D-263EA76F2C56";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.22;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = 0.01;
+"C739BCE2-A040-420C-9960-7F9501FAB0A4" = 0.19;
+"E6B0CB5D-8995-4044-8550-D5C767CFF4CB" = 0.58;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Scrambled;
+},
+);
+},
+);
+weightClass = 300;
+},
+{
+axesValues = (
+0,
+39,
+11,
+);
+id = "0BB695DC-39F4-4AD9-BA34-A5578152A944";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.39;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = 0.5;
+"C739BCE2-A040-420C-9960-7F9501FAB0A4" = 0.11;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Posted;
+},
+);
+},
+);
+weightClass = 500;
+},
+{
+axesValues = (
+72,
+0,
+100,
+);
+id = "5DB63099-D5A0-4354-9D6A-F6CED2091132";
+instanceInterpolations = {
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = -0.72;
+"C739BCE2-A040-420C-9960-7F9501FAB0A4" = 1;
+"E6B0CB5D-8995-4044-8550-D5C767CFF4CB" = 0.72;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Destroyed;
+},
+);
+},
+);
+},
+{
+axesValues = (
+0,
+10,
+0,
+);
+id = "1F9BB06E-EE1B-4DF1-A388-FB98DE095173";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.1;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = 0.9;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Thin;
+},
+);
+},
+);
+weightClass = 200;
+},
+{
+axesValues = (
+0,
+45,
+0,
+);
+id = "E05D3792-B2A8-45DF-B0F8-76E53CDFBA58";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.45;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = 0.55;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Light;
+},
+);
+},
+);
+weightClass = 300;
+},
+{
+axesValues = (
+0,
+65,
+0,
+);
+id = "DCD08667-6EC3-406B-9F63-403BD66BF3EB";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 0.65;
+"A9898EB4-D6B4-4312-A3A3-EB2BCB123BE0" = 0.35;
+};
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Regular;
+},
+);
+},
+);
+},
+{
+axesValues = (
+0,
+100,
+0,
+);
+id = "992533D4-AB24-4AFC-A838-9CD0BE58F873";
+instanceInterpolations = {
+"A5F0D2ED-0E56-4BDB-8FC1-91EFF7DE1A3D" = 1;
+};
+isBold = 1;
+linkStyle = Regular;
+properties = (
+{
+key = styleNames;
+values = (
+{
+language = dflt;
+value = Bold;
+},
+);
+},
+);
+weightClass = 700;
+},
+);
 metrics = (
 {
 type = ascender;
@@ -174161,7 +175552,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "Ultimatrix Round";
+value = "Ultimatrix Square";
 },
 );
 },
